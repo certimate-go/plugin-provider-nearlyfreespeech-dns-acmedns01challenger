@@ -1,0 +1,22 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "nearlyfreespeech-dns",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "apiKey",
+        "valueType": "secret",
+        "labelKey": "plugin.nearlyfreespeech-dns.access.apiKey",
+        "secret": true,
+        "required": true
+      },
+      {
+        "name": "login",
+        "valueType": "text",
+        "labelKey": "plugin.nearlyfreespeech-dns.access.login",
+        "required": true
+      }
+    ]
+  }
+}

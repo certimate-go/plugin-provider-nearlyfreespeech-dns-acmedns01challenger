@@ -1,0 +1,14 @@
+{
+  "version": "0.1.0",
+  "provider_type": "nearlyfreespeech-dns",
+  "access_provider_type": "nearlyfreespeech-dns",
+  "capability": "dns",
+  "protocol_version": 4,
+  "binary": "nearlyfreespeech-dns.exe",
+  "icon": "icon.png",
+  "usages": [
+    "dns"
+  ],
+  "display_name_key": "plugin.nearlyfreespeech-dns.name",
+  "description": "ACME DNS-01 via NearlyFreeSpeech.NET."
+}

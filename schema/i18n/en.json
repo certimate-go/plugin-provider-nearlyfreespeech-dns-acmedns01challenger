@@ -1,0 +1,7 @@
+{
+  "plugin.nearlyfreespeech-dns.name": "NearlyFreeSpeech.NET",
+  "plugin.nearlyfreespeech-dns.description": "ACME DNS-01 via NearlyFreeSpeech.NET.",
+  "plugin.nearlyfreespeech-dns.access.apiKey": "API Key for API requests",
+  "plugin.nearlyfreespeech-dns.access.login": "Username for API requests",
+  "plugin.nearlyfreespeech-dns.config.httpTimeout": "API request timeout in seconds"
+}
